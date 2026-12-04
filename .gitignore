@@ -1,0 +1,13 @@
+# 실제 환자 자료는 절대 올리지 않는다
+case-*/
+*.docx
+*.xlsx
+*.hwp
+*.pdf
+환자*/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 스킬 본체는 올린다
+!/case-report/
