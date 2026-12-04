@@ -177,6 +177,6 @@ Three or more patients make a case series, which has a different structure and d
 ## 8. Contact and license
 
 - Author: ChoFooyoung
-- Problems and suggestions: chofy1989@gmail.com, or Issues at github.com/hanihani2023/case-report-kit
-- Latest version: Releases at github.com/hanihani2023/case-report-kit
+- Problems and suggestions: chofy1989@gmail.com, or Issues at github.com/case-report-kit/case-report-kit
+- Latest version: Releases at github.com/case-report-kit/case-report-kit
 - License: MIT. You may use, modify, and redistribute the kit freely. It comes with no warranty.
